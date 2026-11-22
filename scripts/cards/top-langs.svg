@@ -12,16 +12,16 @@
     Most Used Languages
   </text>
 
-  <rect x="30" y="60" width="198.0875116324347" height="14" fill="#2b7489"/><rect x="228.0875116324347" y="60" width="110.38097228399394" height="14" fill="#f1e05a"/><rect x="338.4684839164287" y="60" width="56.15087424110085" height="14" fill="#c6538c"/><rect x="394.6193581575295" y="60" width="53.20369308591301" height="14" fill="#e34c26"/><rect x="447.82305124344253" y="60" width="21.343485925870354" height="14" fill="#563d7c"/><rect x="469.1665371693129" y="60" width="0.42478704383440774" height="14" fill="#384d54"/>
+  <rect x="30" y="60" width="196.5364081906799" height="14" fill="#2b7489"/><rect x="226.5364081906799" y="60" width="111.32218216101887" height="14" fill="#f1e05a"/><rect x="337.8585903516988" y="60" width="56.137330080785006" height="14" fill="#c6538c"/><rect x="393.9959204324838" y="60" width="54.00078507750204" height="14" fill="#e34c26"/><rect x="447.9967055099858" y="60" width="21.176358002429666" height="14" fill="#563d7c"/><rect x="469.17306351241547" y="60" width="0.4214607935308196" height="14" fill="#384d54"/>
   
         <circle cx="40" cy="120" r="6" fill="#2b7489"/>
         <text x="54" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          TypeScript 45.02%
+          TypeScript 44.67%
         </text>
       
         <circle cx="40" cy="148" r="6" fill="#f1e05a"/>
         <text x="54" y="153" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          JavaScript 25.09%
+          JavaScript 25.30%
         </text>
       
         <circle cx="40" cy="176" r="6" fill="#c6538c"/>
@@ -31,12 +31,12 @@
       
         <circle cx="270" cy="120" r="6" fill="#e34c26"/>
         <text x="284" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          HTML 12.09%
+          HTML 12.27%
         </text>
       
         <circle cx="270" cy="148" r="6" fill="#563d7c"/>
         <text x="284" y="153" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          CSS 4.85%
+          CSS 4.81%
         </text>
       
         <circle cx="270" cy="176" r="6" fill="#384d54"/>
