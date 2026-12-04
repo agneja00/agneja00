@@ -12,31 +12,31 @@
     Most Used Languages
   </text>
 
-  <rect x="30" y="60" width="196.5364081906799" height="14" fill="#2b7489"/><rect x="226.5364081906799" y="60" width="111.32218216101887" height="14" fill="#f1e05a"/><rect x="337.8585903516988" y="60" width="56.137330080785006" height="14" fill="#c6538c"/><rect x="393.9959204324838" y="60" width="54.00078507750204" height="14" fill="#e34c26"/><rect x="447.9967055099858" y="60" width="21.176358002429666" height="14" fill="#563d7c"/><rect x="469.17306351241547" y="60" width="0.4214607935308196" height="14" fill="#384d54"/>
+  <rect x="30" y="60" width="195.59634030732602" height="14" fill="#2b7489"/><rect x="225.59634030732602" y="60" width="112.8943054300139" height="14" fill="#f1e05a"/><rect x="338.49064573733995" y="60" width="55.868815450076056" height="14" fill="#c6538c"/><rect x="394.359461187416" y="60" width="53.742489913798806" height="14" fill="#e34c26"/><rect x="448.1019511012148" y="60" width="21.075067792499834" height="14" fill="#563d7c"/><rect x="469.17701889371466" y="60" width="0.4194448731233052" height="14" fill="#384d54"/>
   
         <circle cx="40" cy="120" r="6" fill="#2b7489"/>
         <text x="54" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          TypeScript 44.67%
+          TypeScript 44.45%
         </text>
       
         <circle cx="40" cy="148" r="6" fill="#f1e05a"/>
         <text x="54" y="153" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          JavaScript 25.30%
+          JavaScript 25.66%
         </text>
       
         <circle cx="40" cy="176" r="6" fill="#c6538c"/>
         <text x="54" y="181" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          SCSS 12.76%
+          SCSS 12.70%
         </text>
       
         <circle cx="270" cy="120" r="6" fill="#e34c26"/>
         <text x="284" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          HTML 12.27%
+          HTML 12.21%
         </text>
       
         <circle cx="270" cy="148" r="6" fill="#563d7c"/>
         <text x="284" y="153" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          CSS 4.81%
+          CSS 4.79%
         </text>
       
         <circle cx="270" cy="176" r="6" fill="#384d54"/>
