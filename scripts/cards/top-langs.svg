@@ -12,7 +12,7 @@
     Most Used Languages
   </text>
 
-  <rect x="30" y="60" width="188.5528867201945" height="14" fill="#2b7489"/><rect x="218.5528867201945" y="60" width="119.44243774094964" height="14" fill="#f1e05a"/><rect x="337.99532446114415" y="60" width="59.08796388783807" height="14" fill="#c6538c"/><rect x="397.08328834898225" y="60" width="51.80721478150357" height="14" fill="#e34c26"/><rect x="448.8905031304858" y="60" width="20.31615143645305" height="14" fill="#563d7c"/><rect x="469.2066545669388" y="60" width="0.4043406002541793" height="14" fill="#384d54"/>
+  <rect x="30" y="60" width="188.5358976778266" height="14" fill="#2b7489"/><rect x="218.5358976778266" y="60" width="119.43167570664401" height="14" fill="#f1e05a"/><rect x="337.9675733844706" y="60" width="59.082639928394194" height="14" fill="#c6538c"/><rect x="397.0502133128648" y="60" width="51.84219183112455" height="14" fill="#e34c26"/><rect x="448.8924051439893" y="60" width="20.314320905170764" height="14" fill="#563d7c"/><rect x="469.20672604916007" y="60" width="0.4043041682498315" height="14" fill="#384d54"/>
   
         <circle cx="40" cy="120" r="6" fill="#2b7489"/>
         <text x="54" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
@@ -21,7 +21,7 @@
       
         <circle cx="40" cy="148" r="6" fill="#f1e05a"/>
         <text x="54" y="153" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          JavaScript 27.15%
+          JavaScript 27.14%
         </text>
       
         <circle cx="40" cy="176" r="6" fill="#c6538c"/>
@@ -31,7 +31,7 @@
       
         <circle cx="270" cy="120" r="6" fill="#e34c26"/>
         <text x="284" y="125" fill="#ffffff" font-size="15" font-family="Segoe UI">
-          HTML 11.77%
+          HTML 11.78%
         </text>
       
         <circle cx="270" cy="148" r="6" fill="#563d7c"/>
